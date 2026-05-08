@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "555566565105",
+    "project_id": "eliya-s-project",
+    "storage_bucket": "eliya-s-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555566565105:android:9f7be4a6380a40f82a4b50",
+        "android_client_info": {
+          "package_name": "com.example.eliyasproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "555566565105-1aijg9h26bp1ek06blpfu65p1okbcib4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlzpE88Rdc79j1iTp0htT9D6Dty3bNDvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "555566565105-1aijg9h26bp1ek06blpfu65p1okbcib4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
